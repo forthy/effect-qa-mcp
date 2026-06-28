@@ -1,0 +1,39 @@
+{
+  "name": "effect-qa-mcp",
+  "private": true,
+  "type": "module",
+  "module": "index.ts",
+  "scripts": {
+    "dev": "bun run ./src/index.ts",
+    "prepare": "effect-tsgo patch && sh scripts/prepare-effect.sh",
+    "test": "QA_SERVICE_URL=http://www.example.com vitest run",
+    "test:coverage": "QA_SERVICE_URL=http://www.example.com vitest run --coverage",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "fallow": "bunx fallow",
+    "docs": "bunx typedoc --entryPointStrategy Expand src",
+    "codegraph:init": "bunx codegraph init",
+    "codegraph:sync": "bunx codegraph sync"
+  },
+  "dependencies": {
+    "@effect/ai": "^0.36.0",
+    "@effect/platform": "^0.96.1",
+    "@effect/platform-node": "^0.107.0",
+    "effect": "^3.21.4"
+  },
+  "devDependencies": {
+    "@effect/language-service": "^0.86.2",
+    "@effect/rpc": "^0.75.1",
+    "@effect/tsgo": "0.14.5",
+    "@effect/vitest": "^0.29.0",
+    "@types/bun": "latest",
+    "@typescript/native-preview": "latest",
+    "@vitest/coverage-v8": "3.2.6",
+    "nock": "^14.0.16",
+    "oxfmt": "^0.54.0",
+    "vite-tsconfig-paths": "^6.1.1"
+  },
+  "peerDependencies": {
+    "typescript": "^6.0.3"
+  }
+}

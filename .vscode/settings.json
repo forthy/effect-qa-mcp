@@ -1,0 +1,5 @@
+{
+  "typescript.native-preview.tsdk": "node_modules/@typescript/native-preview",
+  "js/ts.experimental.useTsgo": true,
+  "js/ts.tsdk.path": "node_modules/typescript/lib"
+}

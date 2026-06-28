@@ -1,0 +1,9 @@
+{
+  "ignorePatterns": [
+    "**/node_modules/**",
+    "src/data/definitions/**",
+    "**/__tests__/**",
+    "**/*.generated.ts",
+    ".opencode/**"
+  ]
+}
